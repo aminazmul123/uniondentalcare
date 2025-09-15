@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Union Dental and Oral Care</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css"/>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('assets/herosection.jpeg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: scroll;
+        }
+        .sticky-nav {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            transition: background-color 0.3s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+<header class="bg-white shadow-md sticky-nav" id="navbar" role="banner">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+        <a href="index.html" aria-label="Union Dental and Oral Care - Home">
+            <img src="assets/logo.png" alt="Union Dental and Oral Care Logo" class="h-10" width="40" height="40">
+        </a>
+        <nav class="hidden md:flex items-center space-x-8" role="navigation" aria-label="Main navigation">
+            <a class="text-gray-600 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="services.html" data-i18n="nav.services">Services</a>
+            <a class="text-gray-600 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="dental-implants.html" data-i18n="nav.implants">Dental Implants</a>
+            <a class="text-gray-600 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="teeth-straightening.html" data-i18n="nav.straightening">Teeth Straightening</a>
+            <a class="text-gray-600 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="about.html" data-i18n="nav.about">About Us</a>
+            <a class="text-gray-600 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="contact.html" data-i18n="nav.contact">Contact</a>
+        </nav>
+        <button id="lang-toggle" class="px-3 py-1 rounded border border-gray-300 text-gray-700 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 mr-2" aria-label="Toggle language between English and Bengali">বাংলা</button>
+        <button class="md:hidden focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded p-1" id="mobile-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+            <span class="material-icons" aria-hidden="true">menu</span>
+        </button>
+        <a class="bg-cyan-500 hover:bg-cyan-600 text-white font-bold py-2 px-4 rounded-full transition duration-300 hidden md:flex items-center focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2" href="https://wa.me/+8801890868955?text=Hello%20Union%20Dental!%20I'd%20like%20to%20book%20a%20free%20consultation." target="_blank" rel="noopener noreferrer" data-i18n-cta="cta.book" aria-label="Book a free consultation via WhatsApp">
+            <span class="material-icons mr-2 text-sm" aria-hidden="true">calendar_today</span>
+            Book Consultation
+        </a>
+    </div>
+    <div class="hidden md:hidden border-t border-gray-100" id="mobile-menu" role="navigation" aria-label="Mobile navigation">
+        <div class="px-6 py-4 space-y-3">
+            <a class="block text-gray-700 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="services.html" data-i18n="nav.services">Services</a>
+            <a class="block text-gray-700 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="dental-implants.html" data-i18n="nav.implants">Dental Implants</a>
+            <a class="block text-gray-700 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="teeth-straightening.html" data-i18n="nav.straightening">Teeth Straightening</a>
+            <a class="block text-gray-700 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="about.html" data-i18n="nav.about">About Us</a>
+            <a class="block text-gray-700 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="contact.html" data-i18n="nav.contact">Contact</a>
+            <a class="block bg-cyan-500 hover:bg-cyan-600 text-white font-bold py-2 px-4 rounded-full transition duration-300 inline-flex items-center focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2" href="https://wa.me/+8801890868955?text=Hello%20Union%20Dental!%20I'd%20like%20to%20book%20a%20free%20consultation." target="_blank" rel="noopener noreferrer" data-i18n-cta="cta.book" aria-label="Book a free consultation via WhatsApp">
+                <span class="material-icons mr-2 text-sm" aria-hidden="true">calendar_today</span>
+                Book Consultation
+            </a>
+        </div>
+    </div>
+</header>
+<section class="hero-bg text-white py-32">
+<div class="container mx-auto px-6 text-center">
+<h2 class="text-4xl md:text-6xl font-bold mb-4" data-i18n="hero.title">Experience the Future of Dentistry</h2>
+<p class="text-lg md:text-xl mb-8 max-w-3xl mx-auto" data-i18n="hero.subtitle">Book your free consultation with us and take the first step towards a healthier, brighter smile.</p>
+<a class="bg-cyan-500 hover:bg-cyan-600 text-white font-bold py-3 px-8 rounded-full text-lg transition duration-300" href="https://wa.me/+8801890868955?text=Hello%20Union%20Dental!%20I'd%20like%20to%20book%20a%20free%20consultation." target="_blank" data-i18n-cta="cta.free">
+                Book Your Free Consultation
+            </a>
+</div>
+</section>
+<section class="py-20 bg-white">
+<div class="container mx-auto px-6 text-center">
+<h3 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6" data-i18n="testimonial.title">Patient Testimonial</h3>
+<p class="text-gray-600 mb-8 max-w-2xl mx-auto" data-i18n="testimonial.desc">Hear from one of our patients about their experience with Union Dental and Oral Care.</p>
+<div class="relative" style="padding-top: 56.25%;">
+<iframe class="absolute top-0 left-0 w-full h-full rounded-lg shadow-lg" src="https://www.youtube.com/embed/ecgFbqPD_2Y?rel=0&modestbranding=1" title="Patient Testimonial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+</div>
+</section>
+<section class="py-20 bg-white" id="services">
+<div class="container mx-auto px-6">
+<div class="text-center mb-12">
+<h3 class="text-3xl md:text-4xl font-bold text-gray-800" data-i18n="services.title">Our Services</h3>
+<p class="text-gray-600 mt-4 max-w-2xl mx-auto" data-i18n="services.desc">We offer a wide range of dental services to meet your needs. Our team is dedicated to providing you with the highest quality care in a comfortable environment.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-gray-50 rounded-lg shadow-lg overflow-hidden">
+<img alt="Dental Implants" class="w-full h-64 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdF1WfbV2cjXNxgUPBy7UiiTjZA3sgAs8fXG9PnSRG1bAqib98F0pZ7s4j7IWQowVgoCseGRD2mTUeRx4gDivN-H_DivOZOVY7XSwbGJUxzXdJlm77IrjUVkOMKDHpAHTNk3Nw6AX76Q_yrw7Yz6ZOVkD5DTUfjtGNXS9CX2xhjuXdQF067DwyrExuQWBuvsijSLirOM6kdzJ0aPkqBBn2fW-GDYDwHUXHskPvKsqG9IzzmORqcaSaFv3hPP0rvlFfJm-6LFu9eg"/>
+<div class="p-6">
+<h4 class="text-2xl font-bold text-gray-800 mb-2" data-i18n="card.implants.title">Dental Implants</h4>
+<p class="text-gray-600 mb-4" data-i18n="card.implants.desc">Restore your smile with our advanced dental implant solutions that look and feel natural.</p>
+<a class="text-cyan-600 hover:text-cyan-700 font-semibold" href="dental-implants.html">Learn More →</a>
+</div>
+</div>
+<div class="bg-gray-50 rounded-lg shadow-lg overflow-hidden">
+<img alt="Teeth Straightening" class="w-full h-64 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkCyiUkADGAk2P6GUQD2qzrPKqrPnXjClOI--lmnoBEOiDRcZ5vGxyfqUiiZixjmwDlDAhVMBDAoemVKmxHbkX0zZ5W9e4DYV-mg5bvnHUJ06KuLX-fWBzRaJrE2DijCPsUzCFswYIWMoEx4Hku__0Wk5bC-e34Ge_9R9tyPMZ9Cgeo9H0NnP_m2X-39mDI5exQsMOOCtr4TtdYTua3fnxolluUzsEPdMkEXky80kiEzXlXyowOJua73N8fK2h8vUB0cMESpP8cA"/>
+<div class="p-6">
+<h4 class="text-2xl font-bold text-gray-800 mb-2" data-i18n="card.straight.title">Teeth Straightening</h4>
+<p class="text-gray-600 mb-4" data-i18n="card.straight.desc">Achieve a perfectly aligned smile with our modern and discreet teeth straightening treatments.</p>
+<a class="text-cyan-600 hover:text-cyan-700 font-semibold" href="teeth-straightening.html">Learn More →</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 bg-gray-50" id="about">
+<div class="container mx-auto px-6 text-center">
+<img alt="Dr. Syed Hasan" class="w-48 h-48 rounded-full mx-auto -mb-24 object-cover border-8 border-gray-50 shadow-lg" src="assets/drsyedhasan.jpeg" loading="lazy" width="192" height="192"/>
+</div>
+<div class="bg-white pt-32 pb-12">
+<div class="container mx-auto px-6 text-center">
+<h3 class="text-3xl md:text-4xl font-bold text-gray-800" data-i18n="doctor.title">Meet Dr. Syed Hasan, BDS</h3>
+<p class="text-cyan-600 font-semibold text-lg mt-2" data-i18n="doctor.subtitle">Specialist in Implantology</p>
+<p class="text-gray-600 mt-6 max-w-3xl mx-auto" data-i18n="doctor.desc">With over 15 years of experience and a genuine passion for dental health, Dr. Syed Hasan provides exceptional dental services. He is dedicated to creating beautiful, healthy smiles and ensuring every patient feels comfortable and cared for.</p>
+</div>
+</div>
+</section>
+<section class="py-20 bg-gray-50">
+<div class="container mx-auto px-6">
+<div class="text-center mb-12">
+<h3 class="text-3xl md:text-4xl font-bold text-gray-800" data-i18n="why.title">Why Choose Us?</h3>
+<p class="text-gray-600 mt-4 max-w-2xl mx-auto" data-i18n="why.desc">We are committed to providing you with the best dental care possible. Here are a few reasons why our patients choose us.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-white p-8 rounded-lg shadow-lg text-center">
+<div class="bg-cyan-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6">
+<span class="material-icons text-cyan-600 text-4xl">verified_user</span>
+</div>
+<h4 class="text-xl font-bold text-gray-800 mb-2" data-i18n="why.item1.title">Experienced Professionals</h4>
+<p class="text-gray-600" data-i18n="why.item1.desc">Our skilled team has years of experience and expertise to ensure the highest quality of care.</p>
+</div>
+<div class="bg-white p-8 rounded-lg shadow-lg text-center">
+<div class="bg-cyan-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6">
+<span class="material-icons text-cyan-600 text-4xl">biotech</span>
+</div>
+<h4 class="text-xl font-bold text-gray-800 mb-2" data-i18n="why.item2.title">Advanced Technology</h4>
+<p class="text-gray-600" data-i18n="why.item2.desc">We utilize the latest dental technology for effective, comfortable treatments.</p>
+</div>
+<div class="bg-white p-8 rounded-lg shadow-lg text-center">
+<div class="bg-cyan-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6">
+<span class="material-icons text-cyan-600 text-4xl">schedule</span>
+</div>
+<h4 class="text-xl font-bold text-gray-800 mb-2" data-i18n="why.item3.title">Convenient Scheduling</h4>
+<p class="text-gray-600" data-i18n="why.item3.desc">We offer flexible appointment times to fit your busy schedule, making dental care easy and accessible.</p>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-gray-800 text-white py-12" role="contentinfo">
+<div class="container mx-auto px-6 text-center">
+<h4 class="text-2xl font-bold mb-2">Union Dental and Oral Care</h4>
+<p class="mb-6">Your Partner in Dental Health.</p>
+<div class="mb-6">
+<h5 class="font-bold text-lg mb-2" data-i18n="footer.quick">QUICK LINKS</h5>
+<nav class="flex flex-col md:flex-row justify-center md:space-x-6 space-y-2 md:space-y-0" aria-label="Footer navigation">
+<a class="hover:text-cyan-400 focus:outline-none focus:ring-2 focus:ring-cyan-400 focus:ring-offset-2 focus:ring-offset-gray-800 rounded px-2 py-1" href="services.html" data-i18n="nav.services">Services</a>
+<a class="hover:text-cyan-400 focus:outline-none focus:ring-2 focus:ring-cyan-400 focus:ring-offset-2 focus:ring-offset-gray-800 rounded px-2 py-1" href="about.html" data-i18n="nav.about">About Us</a>
+<a class="hover:text-cyan-400 focus:outline-none focus:ring-2 focus:ring-cyan-400 focus:ring-offset-2 focus:ring-offset-gray-800 rounded px-2 py-1" href="contact.html" data-i18n="nav.contact">Contact</a>
+</nav>
+</div>
+<div class="mb-8">
+<h5 class="font-bold text-lg mb-2">CONNECT WITH US</h5>
+<a class="inline-flex items-center bg-green-500 hover:bg-green-600 text-white font-bold py-2 px-4 rounded-full transition duration-300 focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-offset-2 focus:ring-offset-gray-800" href="https://wa.me/+8801890868955?text=Hello%20Union%20Dental!%20I'd%20like%20to%20book%20a%20free%20consultation." target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+<svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.894 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.508-.182-.008-.381-.008-.58-.008-.198 0-.521.074-.792.372-.271.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"></path></svg>
+                    WhatsApp Us
+                </a>
+</div>
+<div class="border-t border-gray-700 pt-6 mt-6 text-sm text-gray-400">
+<p>© 2024 Union Dental and Oral Care. All rights reserved.</p>
+<address class="mt-2 not-italic">
+Address: 123 Dental St, Smile City, Med-12345 | 
+Phone: <a href="tel:+8801234567890" class="hover:text-cyan-400 focus:outline-none focus:ring-2 focus:ring-cyan-400 focus:ring-offset-2 focus:ring-offset-gray-800 rounded px-1">(123) 456-7890</a> | 
+Email: <a href="mailto:contact@uniondental.care" class="hover:text-cyan-400 focus:outline-none focus:ring-2 focus:ring-cyan-400 focus:ring-offset-2 focus:ring-offset-gray-800 rounded px-1">contact@uniondental.care</a>
+</address>
+</div>
+</div>
+</footer>
+<script>
+        // Simple script to handle navbar background change on scroll
+        const navbar = document.getElementById('navbar');
+        window.onscroll = function () {
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-white', 'shadow-lg');
+            } else {
+                 navbar.classList.remove('shadow-lg');
+            }
+        };
+        // Mobile menu toggle
+        const mobileToggle = document.getElementById('mobile-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (mobileToggle && mobileMenu) {
+            mobileToggle.addEventListener('click', function () {
+                const isHidden = mobileMenu.classList.contains('hidden');
+                mobileMenu.classList.toggle('hidden');
+                mobileToggle.setAttribute('aria-expanded', !isHidden);
+            });
+        }
+        // Custom i18n (EN/BN)
+        const translations = {
+            en: {
+                'nav.services': 'Services',
+                'nav.implants': 'Dental Implants',
+                'nav.straightening': 'Teeth Straightening',
+                'nav.about': 'About Us',
+                'nav.contact': 'Contact',
+                'cta.book': 'Book Consultation',
+                'cta.free': 'Book Your Free Consultation',
+                'hero.title': 'Experience the Future of Dentistry',
+                'hero.subtitle': 'Book your free consultation with us and take the first step towards a healthier, brighter smile.',
+                'services.title': 'Our Services',
+                'services.desc': 'We offer a wide range of dental services to meet your needs. Our team is dedicated to providing you with the highest quality care in a comfortable environment.',
+                'card.implants.title': 'Dental Implants',
+                'card.implants.desc': 'Restore your smile with our advanced dental implant solutions that look and feel natural.',
+                'card.straight.title': 'Teeth Straightening',
+                'card.straight.desc': 'Achieve a perfectly aligned smile with our modern and discreet teeth straightening treatments.',
+                'why.title': 'Why Choose Us?',
+                'why.desc': 'We are committed to providing you with the best dental care possible. Here are a few reasons why our patients choose us.',
+                'why.item1.title': 'Experienced Professionals',
+                'why.item1.desc': 'Our skilled team has years of experience and expertise to ensure the highest quality of care.',
+                'why.item2.title': 'Advanced Technology',
+                'why.item2.desc': 'We utilize the latest dental technology for effective, comfortable treatments.',
+                'why.item3.title': 'Convenient Scheduling',
+                'why.item3.desc': 'We offer flexible appointment times to fit your busy schedule, making dental care easy and accessible.',
+                'testimonial.title': 'Patient Testimonial',
+                'testimonial.desc': 'Hear from one of our patients about their experience with Union Dental and Oral Care.',
+                'footer.quick': 'QUICK LINKS',
+                'doctor.title': 'Meet Dr. Syed Hasan, BDS',
+                'doctor.subtitle': 'Specialist in Implantology',
+                'doctor.desc': 'With over 15 years of experience and a genuine passion for dental health, Dr. Syed Hasan provides exceptional dental services. He is dedicated to creating beautiful, healthy smiles and ensuring every patient feels comfortable and cared for.'
+            },
+            bn: {
+                'nav.services': 'সেবা',
+                'nav.implants': 'ডেন্টাল ইমপ্লান্ট',
+                'nav.straightening': 'দাঁত সোজা করা',
+                'nav.about': 'আমাদের সম্পর্কে',
+                'nav.contact': 'যোগাযোগ',
+                'cta.book': 'অ্যাপয়েন্টমেন্ট বুক করুন',
+                'cta.free': 'ফ্রি কনসালটেশন বুক করুন',
+                'hero.title': 'আধুনিক ডেন্টিস্ট্রির অভিজ্ঞতা নিন',
+                'hero.subtitle': 'আমাদের সাথে বিনামূল্যে পরামর্শ বুক করুন এবং স্বাস্থ্যকর, উজ্জ্বল হাসির পথে প্রথম পদক্ষেপ নিন।',
+                'services.title': 'আমাদের সেবা',
+                'services.desc': 'আপনার প্রয়োজন অনুযায়ী বিস্তৃত ডেন্টাল সেবা প্রদান করি। আরামদায়ক পরিবেশে সর্বোচ্চ মানের সেবা দিতে আমরা প্রতিশ্রুতিবদ্ধ।',
+                'card.implants.title': 'ডেন্টাল ইমপ্লান্ট',
+                'card.implants.desc': 'প্রাকৃতিক দেখায় ও অনুভবে এমন উন্নত ইমপ্লান্টের মাধ্যমে আপনার হাসি ফিরিয়ে আনুন।',
+                'card.straight.title': 'দাঁত সোজা করা',
+                'card.straight.desc': 'আধুনিক ও প্রায় অদৃশ্য ট্রিটমেন্টে আত্মবিশ্বাসী সোজা হাসি অর্জন করুন।',
+                'why.title': 'কেন আমাদের বেছে নেবেন?',
+                'why.desc': 'সেরা ডেন্টাল কেয়ার দেওয়ার প্রতিশ্রুতি আমাদের। আমাদেরকে বেছে নেওয়ার কিছু কারণ—',
+                'why.item1.title': 'অভিজ্ঞ পেশাজীবী',
+                'why.item1.desc': 'উচ্চমানের সেবা নিশ্চিত করতে আমাদের টিমের বহু বছরের অভিজ্ঞতা রয়েছে।',
+                'why.item2.title': 'আধুনিক প্রযুক্তি',
+                'why.item2.desc': 'আরও কার্যকর ও আরামদায়ক চিকিৎসার জন্য আমরা সর্বাধুনিক প্রযুক্তি ব্যবহার করি।',
+                'why.item3.title': 'সুবিধাজনক সময়সূচি',
+                'why.item3.desc': 'আপনার ব্যস্ত সময়সূচির সাথে মিলিয়ে নমনীয় অ্যাপয়েন্টমেন্ট সুবিধা।',
+                'testimonial.title': 'রোগীর মতামত',
+                'testimonial.desc': 'ইউনিয়ন ডেন্টাল অ্যান্ড ওরাল কেয়ার নিয়ে আমাদের একজন রোগীর অভিজ্ঞতা জানুন।',
+                'footer.quick': 'দ্রুত লিংক',
+                'doctor.title': 'ডাঃ সাইদ হাসান, বিডিএস — পরিচিতি',
+                'doctor.subtitle': 'ইমপ্লান্টোলজি বিশেষজ্ঞ',
+                'doctor.desc': '১৫ বছরেরও বেশি অভিজ্ঞতা ও মুখগহ্বর স্বাস্থ্য নিয়ে আন্তরিক যত্নের মাধ্যমে ডাঃ সাইদ হাসান ব্যক্তিগতকৃত উন্নত ডেন্টাল সেবা দিয়ে থাকেন। সুন্দর ও স্বাস্থ্যকর হাসি গড়ে তুলতে তিনি প্রতিশ্রুতিবদ্ধ এবং প্রতিটি রোগীকে স্বাচ্ছন্দ্য ও যত্নে রাখার বিষয়টি অগ্রাধিকার দেন।'
+            }
+        };
+        function applyTranslations(lang) {
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                const value = translations[lang]?.[key];
+                if (value) el.textContent = value;
+            });
+            document.querySelectorAll('[data-i18n-cta]').forEach(el => {
+                const key = el.getAttribute('data-i18n-cta');
+                const value = translations[lang]?.[key];
+                if (value) {
+                    // Keep icon, replace text content after icon
+                    const icon = el.querySelector('.material-icons');
+                    el.textContent = '';
+                    if (icon) {
+                        el.appendChild(icon);
+                        icon.classList.add('mr-2','text-sm');
+                    }
+                    el.append(' ' + value);
+                }
+            });
+            const isBn = lang === 'bn';
+            document.getElementById('lang-en')?.classList.toggle('bg-gray-200', !isBn);
+            document.getElementById('lang-bn')?.classList.toggle('bg-gray-200', isBn);
+            document.getElementById('m-lang-en')?.classList.toggle('bg-gray-200', !isBn);
+            document.getElementById('m-lang-bn')?.classList.toggle('bg-gray-200', isBn);
+        }
+        function setLanguage(lang) {
+            localStorage.setItem('lang', lang);
+            applyTranslations(lang);
+        }
+        const savedLang = localStorage.getItem('lang') || 'bn';
+        applyTranslations(savedLang);
+        const langToggle = document.getElementById('lang-toggle');
+        function updateToggleLabel(lang){
+            if (!langToggle) return;
+            langToggle.textContent = lang === 'bn' ? 'EN' : 'বাংলা';
+        }
+        updateToggleLabel(savedLang);
+        langToggle?.addEventListener('click', () => {
+            const current = localStorage.getItem('lang') || 'bn';
+            const next = current === 'bn' ? 'en' : 'bn';
+            setLanguage(next);
+            updateToggleLabel(next);
+        });
+    </script>
+    
+
+</body>
+</html>

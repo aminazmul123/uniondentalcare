@@ -1,0 +1,88 @@
+/*
+  Design Tokens and Utilities
+  - Modern, accessible palette
+  - Spacing, radius, shadows
+  - Focus states and transitions
+*/
+
+:root {
+  /* Brand palette */
+  --color-bg: #f8fafc; /* slate-50 */
+  --color-surface: #ffffff;
+  --color-text: #0f172a; /* slate-900 */
+  --color-text-muted: #475569; /* slate-600 */
+  --color-brand: #06b6d4; /* cyan-500 */
+  --color-brand-600: #0891b2; /* cyan-600 */
+  --color-brand-tint: #cffafe; /* cyan-100 */
+  --color-border: #e2e8f0; /* slate-200 */
+  --color-success: #16a34a;
+  --color-danger: #dc2626;
+
+  /* Typography scale */
+  --font-sans: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Liberation Sans', sans-serif;
+  --fs-900: clamp(2rem, 4vw + 1rem, 3.5rem); /* H1 */
+  --fs-800: clamp(1.75rem, 3vw + 0.75rem, 2.75rem); /* H2 */
+  --fs-700: clamp(1.5rem, 2vw + 0.5rem, 2rem); /* H3 */
+  --fs-600: 1.25rem; /* H4 */
+  --fs-500: 1.125rem; /* lead */
+  --fs-400: 1rem; /* body */
+  --fs-300: 0.875rem; /* caption */
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Radius and shadows */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 4px 10px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 10px 25px rgba(15, 23, 42, 0.12);
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration: 200ms;
+}
+
+/* Base */
+html, body { background: var(--color-bg); color: var(--color-text); font-family: var(--font-sans); }
+
+/* Cards */
+.ui-card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); transition: box-shadow var(--duration) var(--ease), transform var(--duration) var(--ease); }
+.ui-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); font-weight: 700; border-radius: 999px; padding: 0.75rem 1.25rem; transition: background-color var(--duration) var(--ease), box-shadow var(--duration) var(--ease), transform var(--duration) var(--ease); }
+.btn-primary { background: var(--color-brand); color: #fff; }
+.btn-primary:hover { background: var(--color-brand-600); box-shadow: var(--shadow-md); }
+.btn-outline { background: transparent; color: var(--color-brand-600); border: 1.5px solid var(--color-brand-600); }
+.btn-outline:hover { background: var(--color-brand-tint); }
+
+/* Focus ring (accessible) */
+.focus-ring:focus { outline: 3px solid color-mix(in srgb, var(--color-brand) 60%, transparent); outline-offset: 2px; }
+
+/* Section spacing helpers */
+.section { padding-block: var(--space-16); }
+.section-sm { padding-block: var(--space-12); }
+
+/* Headings */
+.h1 { font-size: var(--fs-900); line-height: 1.1; letter-spacing: -0.02em; }
+.h2 { font-size: var(--fs-800); line-height: 1.15; letter-spacing: -0.01em; }
+.h3 { font-size: var(--fs-700); line-height: 1.2; }
+.lead { font-size: var(--fs-500); color: var(--color-text-muted); }
+.muted { color: var(--color-text-muted); }
+
+/* Soft separators */
+.divider { border-top: 1px solid var(--color-border); }
+
+/* Nav improvements */
+.nav-link { color: #334155; transition: color var(--duration) var(--ease); }
+.nav-link:hover { color: var(--color-brand-600); }
+

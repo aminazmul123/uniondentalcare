@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Union Dental and Oral Care</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"/>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .sticky-nav {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            transition: background-color 0.3s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky-nav" id="navbar" role="banner">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" aria-label="Union Dental and Oral Care - Home">
+                <img src="assets/logo.png" alt="Union Dental and Oral Care Logo" class="h-10" width="40" height="40">
+            </a>
+            <nav class="hidden md:flex items-center space-x-8" role="navigation" aria-label="Main navigation">
+                <a class="text-gray-600 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="services.html" data-i18n="nav.services">Services</a>
+                <a class="text-gray-600 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="dental-implants.html" data-i18n="nav.implants">Dental Implants</a>
+                <a class="text-gray-600 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="teeth-straightening.html" data-i18n="nav.straightening">Teeth Straightening</a>
+                <a class="text-gray-600 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="about.html" data-i18n="nav.about">About Us</a>
+                <a class="text-gray-600 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="contact.html" data-i18n="nav.contact">Contact</a>
+            </nav>
+            <button id="lang-toggle" class="px-3 py-1 rounded border border-gray-300 text-gray-700 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 mr-2" aria-label="Toggle language between English and Bengali">বাংলা</button>
+            <button class="md:hidden focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded p-1" id="mobile-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+                <span class="material-icons" aria-hidden="true">menu</span>
+            </button>
+            <a class="bg-cyan-500 hover:bg-cyan-600 text-white font-bold py-2 px-4 rounded-full transition duration-300 hidden md:flex items-center focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2" href="https://wa.me/+8801890868955?text=Hello%20Union%20Dental!%20I'd%20like%20to%20book%20a%20free%20consultation." target="_blank" rel="noopener noreferrer" data-i18n-cta="cta.book" aria-label="Book a free consultation via WhatsApp">
+                <span class="material-icons mr-2 text-sm" aria-hidden="true">calendar_today</span>
+                Book Consultation
+            </a>
+        </div>
+        <div class="hidden md:hidden border-t border-gray-100" id="mobile-menu" role="navigation" aria-label="Mobile navigation">
+            <div class="px-6 py-4 space-y-3">
+                <a class="block text-gray-700 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="services.html" data-i18n="nav.services">Services</a>
+                <a class="block text-gray-700 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="dental-implants.html" data-i18n="nav.implants">Dental Implants</a>
+                <a class="block text-gray-700 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="teeth-straightening.html" data-i18n="nav.straightening">Teeth Straightening</a>
+                <a class="block text-gray-700 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="about.html" data-i18n="nav.about">About Us</a>
+                <a class="block text-gray-700 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="contact.html" data-i18n="nav.contact">Contact</a>
+                <a class="block bg-cyan-500 hover:bg-cyan-600 text-white font-bold py-2 px-4 rounded-full transition duration-300 inline-flex items-center focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2" href="https://wa.me/+8801890868955?text=Hello%20Union%20Dental!%20I'd%20like%20to%20book%20a%20free%20consultation." target="_blank" rel="noopener noreferrer" data-i18n-cta="cta.book" aria-label="Book a free consultation via WhatsApp">
+                    <span class="material-icons mr-2 text-sm" aria-hidden="true">calendar_today</span>
+                    Book Consultation
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section class="py-12 md:py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-left md:text-center mb-12">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-800" data-i18n="services.title">Our Services</h1>
+                <p class="text-gray-600 mt-4 max-w-2xl md:mx-auto" data-i18n="services.subtitle">Discover a wide range of dental services tailored to your needs.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- General Dentistry -->
+                <div class="bg-white p-6 rounded-lg border border-gray-200 flex items-center">
+                    <div class="bg-gray-100 p-4 rounded-lg mr-6">
+                        <span class="material-icons text-3xl text-gray-700">medical_information</span>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800" data-i18n="services.general.title">General Dentistry</h3>
+                        <p class="text-gray-600" data-i18n="services.general.desc">Comprehensive dental care for all ages, from check-ups to fillings.</p>
+                    </div>
+                </div>
+
+                <!-- Cosmetic Dentistry -->
+                <div class="bg-white p-6 rounded-lg border border-gray-200 flex items-center">
+                    <div class="bg-gray-100 p-4 rounded-lg mr-6">
+                        <span class="material-icons text-3xl text-gray-700">auto_awesome</span>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800" data-i18n="services.cosmetic.title">Cosmetic Dentistry</h3>
+                        <p class="text-gray-600" data-i18n="services.cosmetic.desc">Enhance your smile with advanced cosmetic procedures like whitening and veneers.</p>
+                    </div>
+                </div>
+
+                <!-- Oral Surgery -->
+                <div class="bg-white p-6 rounded-lg border border-gray-200 flex items-center">
+                    <div class="bg-gray-100 p-4 rounded-lg mr-6">
+                        <span class="material-icons text-3xl text-gray-700">healing</span>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800" data-i18n="services.surgery.title">Oral Surgery</h3>
+                        <p class="text-gray-600" data-i18n="services.surgery.desc">Expert surgical solutions for oral health, including extractions and implants.</p>
+                    </div>
+                </div>
+
+                <!-- Periodontics -->
+                <div class="bg-white p-6 rounded-lg border border-gray-200 flex items-center">
+                    <div class="bg-gray-100 p-4 rounded-lg mr-6">
+                        <span class="material-icons text-3xl text-gray-700">group_work</span>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800" data-i18n="services.periodontics.title">Periodontics</h3>
+                        <p class="text-gray-600" data-i18n="services.periodontics.desc">Specialized care for gum health and maintenance, treating gum disease.</p>
+                    </div>
+                </div>
+
+                <!-- Endodontics -->
+                <div class="bg-white p-6 rounded-lg border border-gray-200 flex items-center">
+                    <div class="bg-gray-100 p-4 rounded-lg mr-6">
+                        <span class="material-icons text-3xl text-gray-700">broken_image</span>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800" data-i18n="services.endodontics.title">Endodontics</h3>
+                        <p class="text-gray-600" data-i18n="services.endodontics.desc">Root canal treatments and procedures to save your natural teeth.</p>
+                    </div>
+                </div>
+
+                <!-- Orthodontics -->
+                <div class="bg-white p-6 rounded-lg border border-gray-200 flex items-center">
+                    <div class="bg-gray-100 p-4 rounded-lg mr-6">
+                        <span class="material-icons text-3xl text-gray-700">straighten</span>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800" data-i18n="services.orthodontics.title">Orthodontics</h3>
+                        <p class="text-gray-600" data-i18n="services.orthodontics.desc">Treatments for teeth alignment, including braces and clear aligners.</p>
+                    </div>
+                </div>
+
+                 <!-- Pediatric Dentistry -->
+                <div class="bg-white p-6 rounded-lg border border-gray-200 flex items-center">
+                    <div class="bg-gray-100 p-4 rounded-lg mr-6">
+                        <span class="material-icons text-3xl text-gray-700">child_care</span>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800" data-i18n="services.pediatric.title">Pediatric Dentistry</h3>
+                        <p class="text-gray-600" data-i18n="services.pediatric.desc">Gentle and friendly oral health care for children of all ages.</p>
+                    </div>
+                </div>
+
+                 <!-- Prosthodontics -->
+                <div class="bg-white p-6 rounded-lg border border-gray-200 flex items-center">
+                    <div class="bg-gray-100 p-4 rounded-lg mr-6">
+                        <span class="material-icons text-3xl text-gray-700">accessibility_new</span>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800" data-i18n="services.prosthodontics.title">Prosthodontics</h3>
+                        <p class="text-gray-600" data-i18n="services.prosthodontics.desc">Prosthetic solutions like dentures and bridges for missing teeth.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-cyan-500 py-10">
+        <div class="container mx-auto px-6">
+            <a href="https://wa.me/YOUR_PHONE_NUMBER?text=Hello%20Union%20Dental!%20I'd%20like%20to%20book%20a%20free%20consultation." target="_blank" class="text-white font-bold text-lg w-full flex items-center justify-center">
+                <svg class="w-6 h-6 mr-3" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.894 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.508-.182-.008-.381-.008-.58-.008-.198 0-.521.074-.792.372-.271.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"></path></svg>
+                <span data-i18n="cta.consultation">Book Free Consultation</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12" role="contentinfo">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-sm text-gray-400">&copy; 2024 Union Dental & Oral Care. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        window.onscroll = function () {
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-white', 'shadow-lg');
+            } else {
+                navbar.classList.remove('shadow-lg');
+            }
+        };
+        // Mobile menu toggle
+        const mobileToggle = document.getElementById('mobile-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (mobileToggle && mobileMenu) {
+            mobileToggle.addEventListener('click', function () {
+                const isHidden = mobileMenu.classList.contains('hidden');
+                mobileMenu.classList.toggle('hidden');
+                mobileToggle.setAttribute('aria-expanded', !isHidden);
+            });
+        }
+
+        // Language toggle functionality
+        const translations = {
+            en: {
+                "nav.services": "Services",
+                "nav.implants": "Dental Implants",
+                "nav.straightening": "Teeth Straightening",
+                "nav.about": "About Us",
+                "nav.contact": "Contact",
+                "cta.book": "Book Consultation",
+                "cta.consultation": "Book Free Consultation",
+                "services.title": "Our Services",
+                "services.subtitle": "Discover a wide range of dental services tailored to your needs.",
+                "services.general.title": "General Dentistry",
+                "services.general.desc": "Comprehensive dental care for all ages, from check-ups to fillings.",
+                "services.cosmetic.title": "Cosmetic Dentistry",
+                "services.cosmetic.desc": "Enhance your smile with advanced cosmetic procedures like whitening and veneers.",
+                "services.surgery.title": "Oral Surgery",
+                "services.surgery.desc": "Expert surgical solutions for oral health, including extractions and implants.",
+                "services.periodontics.title": "Periodontics",
+                "services.periodontics.desc": "Specialized care for gum health and maintenance, treating gum disease.",
+                "services.endodontics.title": "Endodontics",
+                "services.endodontics.desc": "Root canal treatments and procedures to save your natural teeth.",
+                "services.orthodontics.title": "Orthodontics",
+                "services.orthodontics.desc": "Treatments for teeth alignment, including braces and clear aligners.",
+                "services.pediatric.title": "Pediatric Dentistry",
+                "services.pediatric.desc": "Gentle and friendly oral health care for children of all ages.",
+                "services.prosthodontics.title": "Prosthodontics",
+                "services.prosthodontics.desc": "Prosthetic solutions like dentures and bridges for missing teeth."
+            },
+            bn: {
+                "nav.services": "সেবাসমূহ",
+                "nav.implants": "দাঁতের ইমপ্লান্ট",
+                "nav.straightening": "দাঁত সোজা করা",
+                "nav.about": "আমাদের সম্পর্কে",
+                "nav.contact": "যোগাযোগ",
+                "cta.book": "পরামর্শ বুক করুন",
+                "cta.consultation": "বিনামূল্যে পরামর্শ বুক করুন",
+                "services.title": "আমাদের সেবাসমূহ",
+                "services.subtitle": "আপনার প্রয়োজনের জন্য উপযুক্ত বিস্তৃত ডেন্টাল সেবা আবিষ্কার করুন।",
+                "services.general.title": "সাধারণ দন্তচিকিৎসা",
+                "services.general.desc": "সব বয়সের জন্য ব্যাপক দন্তচিকিৎসা, চেক-আপ থেকে ফিলিং পর্যন্ত।",
+                "services.cosmetic.title": "সৌন্দর্য দন্তচিকিৎসা",
+                "services.cosmetic.desc": "হোয়াইটেনিং এবং ভিনিয়ার্সের মতো উন্নত সৌন্দর্য পদ্ধতির মাধ্যমে আপনার হাসি উন্নত করুন।",
+                "services.surgery.title": "মুখগহ্বরের অস্ত্রোপচার",
+                "services.surgery.desc": "দাঁত তোলা এবং ইমপ্লান্ট সহ মুখগহ্বরের স্বাস্থ্যের জন্য বিশেষজ্ঞ অস্ত্রোপচার সমাধান।",
+                "services.periodontics.title": "পিরিয়ডন্টিক্স",
+                "services.periodontics.desc": "মাড়ির স্বাস্থ্য ও রক্ষণাবেক্ষণের জন্য বিশেষায়িত সেবা, মাড়ির রোগের চিকিৎসা।",
+                "services.endodontics.title": "এন্ডোডন্টিক্স",
+                "services.endodontics.desc": "আপনার প্রাকৃতিক দাঁত বাঁচানোর জন্য রুট ক্যানাল চিকিৎসা ও পদ্ধতি।",
+                "services.orthodontics.title": "অর্থোডন্টিক্স",
+                "services.orthodontics.desc": "দাঁতের সারিবদ্ধতার চিকিৎসা, ব্রেস এবং ক্লিয়ার অ্যালাইনার্স সহ।",
+                "services.pediatric.title": "শিশু দন্তচিকিৎসা",
+                "services.pediatric.desc": "সব বয়সের শিশুদের জন্য কোমল ও বন্ধুত্বপূর্ণ মুখগহ্বরের স্বাস্থ্য সেবা।",
+                "services.prosthodontics.title": "প্রস্থোডন্টিক্স",
+                "services.prosthodontics.desc": "হারানো দাঁতের জন্য ডেনচার এবং ব্রিজের মতো কৃত্রিম সমাধান।"
+            }
+        };
+
+        let currentLang = localStorage.getItem('language') || 'en';
+        const langToggle = document.getElementById('lang-toggle');
+
+        function updateLanguage(lang) {
+            currentLang = lang;
+            localStorage.setItem('language', lang);
+            
+            // Update toggle button text
+            langToggle.textContent = lang === 'en' ? 'বাংলা' : 'EN';
+            
+            // Update all elements with data-i18n
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang] && translations[lang][key]) {
+                    el.textContent = translations[lang][key];
+                }
+            });
+            
+            // Update all elements with data-i18n-cta
+            document.querySelectorAll('[data-i18n-cta]').forEach(el => {
+                const key = el.getAttribute('data-i18n-cta');
+                if (translations[lang] && translations[lang][key]) {
+                    el.innerHTML = `<span class="material-icons mr-2 text-sm">calendar_today</span>${translations[lang][key]}`;
+                }
+            });
+        }
+
+        // Initialize language on page load
+        updateLanguage(currentLang);
+
+        // Toggle language on button click
+        langToggle.addEventListener('click', () => {
+            const newLang = currentLang === 'en' ? 'bn' : 'en';
+            updateLanguage(newLang);
+        });
+    </script>
+
+</body>
+</html>

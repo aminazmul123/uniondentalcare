@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Union Dental and Oral Care</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"/>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .sticky-nav {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            transition: background-color 0.3s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky-nav" id="navbar" role="banner">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" aria-label="Union Dental and Oral Care - Home">
+                <img src="assets/logo.png" alt="Union Dental and Oral Care Logo" class="h-10" width="40" height="40">
+            </a>
+            <nav class="hidden md:flex items-center space-x-8" role="navigation" aria-label="Main navigation">
+                <a class="text-gray-600 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="services.html" data-i18n="nav.services">Services</a>
+                <a class="text-gray-600 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="dental-implants.html" data-i18n="nav.implants">Dental Implants</a>
+                <a class="text-gray-600 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="teeth-straightening.html" data-i18n="nav.straightening">Teeth Straightening</a>
+                <a class="text-gray-600 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="about.html" data-i18n="nav.about">About Us</a>
+                <a class="text-gray-600 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="contact.html" data-i18n="nav.contact">Contact</a>
+            </nav>
+            <button id="lang-toggle" class="px-3 py-1 rounded border border-gray-300 text-gray-700 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 mr-2" aria-label="Toggle language between English and Bengali">বাংলা</button>
+            <button class="md:hidden focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded p-1" id="mobile-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+                <span class="material-icons" aria-hidden="true">menu</span>
+            </button>
+            <a class="bg-cyan-500 hover:bg-cyan-600 text-white font-bold py-2 px-4 rounded-full transition duration-300 hidden md:flex items-center focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2" href="https://wa.me/+8801890868955?text=Hello%20Union%20Dental!%20I'd%20like%20to%20book%20a%20free%20consultation." target="_blank" rel="noopener noreferrer" data-i18n-cta="cta.book" aria-label="Book a free consultation via WhatsApp">
+                <span class="material-icons mr-2 text-sm" aria-hidden="true">calendar_today</span>
+                Book Consultation
+            </a>
+        </div>
+        <div class="hidden md:hidden border-t border-gray-100" id="mobile-menu" role="navigation" aria-label="Mobile navigation">
+            <div class="px-6 py-4 space-y-3">
+                <a class="block text-gray-700 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="services.html" data-i18n="nav.services">Services</a>
+                <a class="block text-gray-700 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="dental-implants.html" data-i18n="nav.implants">Dental Implants</a>
+                <a class="block text-gray-700 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="teeth-straightening.html" data-i18n="nav.straightening">Teeth Straightening</a>
+                <a class="block text-gray-700 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="about.html" data-i18n="nav.about">About Us</a>
+                <a class="block text-gray-700 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="contact.html" data-i18n="nav.contact">Contact</a>
+                <a class="block bg-cyan-500 hover:bg-cyan-600 text-white font-bold py-2 px-4 rounded-full transition duration-300 inline-flex items-center focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2" href="https://wa.me/+8801890868955?text=Hello%20Union%20Dental!%20I'd%20like%20to%20book%20a%20free%20consultation." target="_blank" rel="noopener noreferrer" data-i18n-cta="cta.book" aria-label="Book a free consultation via WhatsApp">
+                    <span class="material-icons mr-2 text-sm" aria-hidden="true">calendar_today</span>
+                    Book Consultation
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Form Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-2xl mx-auto text-center">
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6" data-i18n="contact.title">Contact Us</h1>
+                <p class="text-gray-600 mb-12" data-i18n="contact.lead">We're here to help with all your dental needs. Fill out the form below to book your free consultation, and we'll get back to you as soon as possible.</p>
+                <form id="contact-form" class="bg-gray-50 p-8 rounded-lg shadow-lg" novalidate>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="name" class="sr-only" data-i18n="form.name.label">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your Name" class="w-full p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500" aria-required="true" data-i18n-placeholder="form.name.placeholder" required>
+                        </div>
+                        <div>
+                            <label for="phone" class="sr-only" data-i18n="form.phone.label">Phone</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Phone Number" class="w-full p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500" data-i18n-placeholder="form.phone.placeholder">
+                        </div>
+                    </div>
+                    <div class="mt-6">
+                        <label for="email" class="sr-only" data-i18n="form.email.label">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Email Address" class="w-full p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500" aria-required="true" data-i18n-placeholder="form.email.placeholder" required>
+                    </div>
+                    <div class="mt-6">
+                        <label for="message" class="sr-only" data-i18n="form.message.label">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Your Message" class="w-full p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-cyan-500" data-i18n-placeholder="form.message.placeholder"></textarea>
+                    </div>
+                    <div class="mt-8">
+                        <button type="submit" class="bg-cyan-500 hover:bg-cyan-600 text-white font-bold py-3 px-8 rounded-full transition duration-300" data-i18n="form.submit">Send Message</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map and Contact Info Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3690.102631589124!2d91.8339393154284!3d22.35009224719295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30ad27541775f85b%3A0x534b31a4d4a81c7!2sKotowali%20Moor!5e0!3m2!1sen!2sbd!4v1678886472123!5m2!1sen!2sbd" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+                <div class="text-center md:text-left">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-6" data-i18n="location.title">Our Location</h2>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-center md:justify-start">
+                            <span class="material-icons text-cyan-600 mr-3">location_on</span>
+                            <p class="text-gray-600" data-i18n="location.address">Kotowali Moor, Chittagong, Chittagong, Bangladesh, 4000</p>
+                        </div>
+                        <div class="flex items-center justify-center md:justify-start">
+                            <span class="material-icons text-cyan-600 mr-3">phone</span>
+                            <p class="text-gray-600" data-i18n="location.phone">(123) 456-7890</p>
+                        </div>
+                        <div class="flex items-center justify-center md:justify-start">
+                            <span class="material-icons text-cyan-600 mr-3">email</span>
+                            <p class="text-gray-600" data-i18n="location.email">contact@uniondental.care</p>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <a href="https://wa.me/+8801890868955?text=Hello%20Union%20Dental!%20I'd%20like%20to%20book%20a%20free%20consultation." target="_blank" class="bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-full transition duration-300 inline-flex items-center">
+                            <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.894 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.508-.182-.008-.381-.008-.58-.008-.198 0-.521.074-.792.372-.271.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"></path></svg>
+                            <span data-i18n="cta.whatsapp">Chat on WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8" role="contentinfo">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-sm text-gray-400">&copy; 2024 Union Dental & Oral Care. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script>
+        document.getElementById('contact-form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+            
+            const whatsappMessage = `Hello Union Dental!\nI'd like to book a free consultation.\n\nName: ${name}\nPhone: ${phone}\nEmail: ${email}\nMessage: ${message}`;
+            
+            const whatsappUrl = `https://wa.me/+8801890868955?text=${encodeURIComponent(whatsappMessage)}`;
+            
+            window.open(whatsappUrl, '_blank');
+        });
+        // Mobile menu toggle
+        const mobileToggle = document.getElementById('mobile-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (mobileToggle && mobileMenu) {
+            mobileToggle.addEventListener('click', function () {
+                const isHidden = mobileMenu.classList.contains('hidden');
+                mobileMenu.classList.toggle('hidden');
+                mobileToggle.setAttribute('aria-expanded', !isHidden);
+            });
+        }
+    </script>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        window.onscroll = function () {
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-white', 'shadow-lg');
+            } else {
+                navbar.classList.remove('shadow-lg');
+            }
+        };
+
+        // Language toggle functionality
+        const translations = {
+            en: {
+                "nav.services": "Services",
+                "nav.implants": "Dental Implants",
+                "nav.straightening": "Teeth Straightening",
+                "nav.about": "About Us",
+                "nav.contact": "Contact",
+                "cta.book": "Book Consultation",
+                "cta.whatsapp": "Chat on WhatsApp",
+                "contact.title": "Contact Us",
+                "contact.lead": "We're here to help with all your dental needs. Fill out the form below to book your free consultation, and we'll get back to you as soon as possible.",
+                "form.name.label": "Name",
+                "form.name.placeholder": "Your Name",
+                "form.phone.label": "Phone",
+                "form.phone.placeholder": "Phone Number",
+                "form.email.label": "Email",
+                "form.email.placeholder": "Email Address",
+                "form.message.label": "Message",
+                "form.message.placeholder": "Your Message",
+                "form.submit": "Send Message",
+                "location.title": "Our Location",
+                "location.address": "Kotowali Moor, Chittagong, Chittagong, Bangladesh, 4000",
+                "location.phone": "(123) 456-7890",
+                "location.email": "contact@uniondental.care"
+            },
+            bn: {
+                "nav.services": "সেবাসমূহ",
+                "nav.implants": "দাঁতের ইমপ্লান্ট",
+                "nav.straightening": "দাঁত সোজা করা",
+                "nav.about": "আমাদের সম্পর্কে",
+                "nav.contact": "যোগাযোগ",
+                "cta.book": "পরামর্শ বুক করুন",
+                "cta.whatsapp": "হোয়াটসঅ্যাপে চ্যাট করুন",
+                "contact.title": "যোগাযোগ করুন",
+                "contact.lead": "আপনার সব দাঁতের সমস্যার সমাধানে আমরা এখানে আছি। বিনামূল্যে পরামর্শের জন্য নিচের ফর্মটি পূরণ করুন, আমরা যত তাড়াতাড়ি সম্ভব আপনার সাথে যোগাযোগ করব।",
+                "form.name.label": "নাম",
+                "form.name.placeholder": "আপনার নাম",
+                "form.phone.label": "ফোন",
+                "form.phone.placeholder": "ফোন নম্বর",
+                "form.email.label": "ইমেইল",
+                "form.email.placeholder": "ইমেইল ঠিকানা",
+                "form.message.label": "বার্তা",
+                "form.message.placeholder": "আপনার বার্তা",
+                "form.submit": "বার্তা পাঠান",
+                "location.title": "আমাদের অবস্থান",
+                "location.address": "কোটোয়ালী মুর, চট্টগ্রাম, চট্টগ্রাম, বাংলাদেশ, ৪০০০",
+                "location.phone": "(১২৩) ৪৫৬-৭৮৯০",
+                "location.email": "contact@uniondental.care"
+            }
+        };
+
+        let currentLang = localStorage.getItem('language') || 'en';
+        const langToggle = document.getElementById('lang-toggle');
+
+        function updateLanguage(lang) {
+            currentLang = lang;
+            localStorage.setItem('language', lang);
+            
+            // Update toggle button text
+            langToggle.textContent = lang === 'en' ? 'বাংলা' : 'EN';
+            
+            // Update all elements with data-i18n
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang] && translations[lang][key]) {
+                    el.textContent = translations[lang][key];
+                }
+            });
+            
+            // Update all elements with data-i18n-placeholder
+            document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+                const key = el.getAttribute('data-i18n-placeholder');
+                if (translations[lang] && translations[lang][key]) {
+                    el.placeholder = translations[lang][key];
+                }
+            });
+            
+            // Update all elements with data-i18n-cta
+            document.querySelectorAll('[data-i18n-cta]').forEach(el => {
+                const key = el.getAttribute('data-i18n-cta');
+                if (translations[lang] && translations[lang][key]) {
+                    el.innerHTML = `<span class="material-icons mr-2 text-sm">calendar_today</span>${translations[lang][key]}`;
+                }
+            });
+        }
+
+        // Initialize language on page load
+        updateLanguage(currentLang);
+
+        // Toggle language on button click
+        langToggle.addEventListener('click', () => {
+            const newLang = currentLang === 'en' ? 'bn' : 'en';
+            updateLanguage(newLang);
+        });
+    </script>
+
+</body>
+</html>

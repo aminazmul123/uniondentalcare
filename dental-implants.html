@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dental Implants | Union Dental and Oral Care</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"/>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .sticky-nav {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            transition: background-color 0.3s ease-in-out;
+        }
+        .hero-bg-implants {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('assets/herosection.jpeg');
+            background-size: cover;
+            background-position: center;
+        }
+        .process-line {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        @media (min-width: 768px) {
+            .process-line {
+                left: 2.5rem; /* Adjust this value to align with the icons */
+                transform: translateX(0);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky-nav" id="navbar" role="banner">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" aria-label="Union Dental and Oral Care - Home">
+                <img src="assets/logo.png" alt="Union Dental and Oral Care Logo" class="h-10" width="40" height="40">
+            </a>
+            <nav class="hidden md:flex items-center space-x-8" role="navigation" aria-label="Main navigation">
+                <a class="text-gray-600 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="services.html" data-i18n="nav.services">Services</a>
+                <a class="text-gray-600 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="dental-implants.html" data-i18n="nav.implants">Dental Implants</a>
+                <a class="text-gray-600 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="teeth-straightening.html" data-i18n="nav.straightening">Teeth Straightening</a>
+                <a class="text-gray-600 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="about.html" data-i18n="nav.about">About Us</a>
+                <a class="text-gray-600 hover:text-cyan-600 focus:outline-none focus:ring-2 focus:ring-cyan-500 focus:ring-offset-2 rounded px-2 py-1" href="contact.html" data-i18n="nav.contact">Contact</a>
+            </nav>
+            <button id="lang-toggle" class="px-3 py-1 rounded border border-gray-300 text-gray-700 hover:bg-gray-100 mr-2">বাংলা</button>
+            <button class="md:hidden" id="mobile-toggle">
+                <span class="material-icons">menu</span>
+            </button>
+            <a class="bg-cyan-500 hover:bg-cyan-600 text-white font-bold py-2 px-4 rounded-full transition duration-300 hidden md:flex items-center" href="https://wa.me/+8801890868955?text=Hello%20Union%20Dental!%20I'd%20like%20to%20book%20a%20free%20consultation." target="_blank" data-i18n-cta="cta.book">
+                <span class="material-icons mr-2 text-sm">calendar_today</span>
+                Book Consultation
+            </a>
+        </div>
+        <div class="hidden md:hidden border-t border-gray-100" id="mobile-menu">
+            <div class="px-6 py-4 space-y-3">
+                <a class="block text-gray-700" href="services.html" data-i18n="nav.services">Services</a>
+                <a class="block text-gray-700" href="dental-implants.html" data-i18n="nav.implants">Dental Implants</a>
+                <a class="block text-gray-700" href="teeth-straightening.html" data-i18n="nav.straightening">Teeth Straightening</a>
+                <a class="block text-gray-700" href="about.html" data-i18n="nav.about">About Us</a>
+                <a class="block text-gray-700" href="contact.html" data-i18n="nav.contact">Contact</a>
+                <a class="block bg-cyan-500 hover:bg-cyan-600 text-white font-bold py-2 px-4 rounded-full transition duration-300 inline-flex items-center" href="https://wa.me/+8801890868955?text=Hello%20Union%20Dental!%20I'd%20like%20to%20book%20a%20free%20consultation." target="_blank">
+                    <span class="material-icons mr-2 text-sm">calendar_today</span>
+                    Book Consultation
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg-implants text-white py-24 md:py-32">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4" data-i18n="hero.title">Restore Your Smile with Dental Implants</h1>
+            <p class="text-lg md:text-xl mb-8 max-w-3xl mx-auto" data-i18n="hero.subtitle">Our advanced dental implant solutions provide a strong, natural-looking, and long-lasting replacement for missing teeth.</p>
+            <a href="contact.html" class="bg-cyan-500 hover:bg-cyan-600 text-white font-bold py-3 px-8 rounded-full text-lg transition duration-300">
+                <span data-i18n="cta.schedule">Schedule a Consultation</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Patient Testimonial -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h3 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6" data-i18n="testimonial.title">Patient Testimonial</h3>
+            <p class="text-gray-600 mb-8 max-w-2xl mx-auto" data-i18n="testimonial.desc">Hear from one of our patients about their dental implant experience.</p>
+            <div class="relative" style="padding-top: 56.25%;">
+                <iframe class="absolute top-0 left-0 w-full h-full rounded-lg shadow-lg" src="https://www.youtube.com/embed/ecgFbqPD_2Y?rel=0&modestbranding=1" title="Patient Testimonial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- What are Dental Implants? -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6" data-i18n="what.title">What are Dental Implants?</h2>
+            <p class="text-gray-600 max-w-3xl mx-auto" data-i18n="what.desc">Dental implants are titanium posts that are surgically placed into the jawbone beneath your gums. Once in place, they allow your dentist to mount replacement teeth onto them. Because implants fuse to your jawbone, they provide stable support for artificial teeth.</p>
+        </div>
+    </section>
+
+    <!-- Benefits of Dental Implants -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 text-center mb-12" data-i18n="benefits.title">Benefits of Dental Implants</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-lg text-center">
+                    <div class="bg-cyan-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6">
+                        <span class="material-icons text-cyan-600 text-4xl">looks</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2" data-i18n="benefits.item1.title">Natural Look and Feel</h3>
+                    <p class="text-gray-600" data-i18n="benefits.item1.desc">Implants are designed to look, feel, and function like your own teeth.</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-lg text-center">
+                    <div class="bg-cyan-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6">
+                        <span class="material-icons text-cyan-600 text-4xl">autorenew</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2" data-i18n="benefits.item2.title">Improved Chewing</h3>
+                    <p class="text-gray-600" data-i18n="benefits.item2.desc">Enjoy your favorite foods with confidence and comfort.</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-lg text-center">
+                    <div class="bg-cyan-100 rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-6">
+                        <span class="material-icons text-cyan-600 text-4xl">shield</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2" data-i18n="benefits.item3.title">Durability</h3>
+                    <p class="text-gray-600" data-i18n="benefits.item3.desc">With proper care, dental implants can last a lifetime.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Dental Implant Process -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-800 text-center mb-16" data-i18n="process.title">The Dental Implant Process</h2>
+            <div class="relative max-w-2xl mx-auto">
+                <div class="border-l-2 border-gray-200 absolute h-full left-5 md:left-6"></div>
+                <div class="mb-12 flex items-center">
+                    <div class="bg-cyan-500 text-white rounded-full w-12 h-12 flex items-center justify-center text-xl font-bold z-10">
+                        1
+                    </div>
+                    <div class="ml-6">
+                        <h3 class="text-xl font-bold text-gray-800" data-i18n="process.step1.title">Initial Consultation</h3>
+                        <p class="text-gray-600" data-i18n="process.step1.desc">We'll assess your oral health and create a personalized treatment plan.</p>
+                    </div>
+                </div>
+                <div class="mb-12 flex items-center">
+                    <div class="bg-cyan-500 text-white rounded-full w-12 h-12 flex items-center justify-center text-xl font-bold z-10">
+                        2
+                    </div>
+                    <div class="ml-6">
+                        <h3 class="text-xl font-bold text-gray-800" data-i18n="process.step2.title">Implant Placement</h3>
+                        <p class="text-gray-600" data-i18n="process.step2.desc">The implant is surgically placed into the jawbone.</p>
+                    </div>
+                </div>
+                <div class="mb-12 flex items-center">
+                    <div class="bg-cyan-500 text-white rounded-full w-12 h-12 flex items-center justify-center text-xl font-bold z-10">
+                        3
+                    </div>
+                    <div class="ml-6">
+                        <h3 class="text-xl font-bold text-gray-800" data-i18n="process.step3.title">Healing Period</h3>
+                        <p class="text-gray-600" data-i18n="process.step3.desc">The implant fuses with the jawbone over several months.</p>
+                    </div>
+                </div>
+                <div class="flex items-center">
+                    <div class="bg-cyan-500 text-white rounded-full w-12 h-12 flex items-center justify-center text-xl font-bold z-10">
+                        4
+                    </div>
+                    <div class="ml-6">
+                        <h3 class="text-xl font-bold text-gray-800" data-i18n="process.step4.title">Final Restoration</h3>
+                        <p class="text-gray-600" data-i18n="process.step4.desc">A custom crown is attached to the implant.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-cyan-600 text-white py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4" data-i18n="ctaSection.title">Ready to Restore Your Smile?</h2>
+            <p class="text-lg mb-8 max-w-2xl mx-auto" data-i18n="ctaSection.desc">Contact us today to schedule your consultation and find out if dental implants are right for you.</p>
+            <a href="contact.html" class="bg-white text-cyan-600 font-bold py-3 px-8 rounded-full text-lg transition duration-300 hover:bg-gray-100" data-i18n="ctaSection.button">
+                Book Your Consultation
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+             <div class="flex justify-center space-x-4">
+                <a href="#" class="text-gray-400 hover:text-white"><p>Privacy Policy</p></a>
+                <a href="#" class="text-gray-400 hover:text-white"><p>Terms of Service</p></a>
+            </div>
+            <div class="flex justify-center space-x-6 my-4">
+                <a href="#" class="hover:text-cyan-400"><span class="material-icons">camera_alt</span></a>
+                <a href="#" class="hover:text-cyan-400"><span class="material-icons">people</span></a>
+            </div>
+            <p class="text-sm text-gray-400">&copy; 2024 Union Dental and Oral Care. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        window.onscroll = function () {
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-white', 'shadow-lg');
+            } else {
+                navbar.classList.remove('shadow-lg');
+            }
+        };
+        // Mobile menu toggle
+        const mobileToggle = document.getElementById('mobile-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (mobileToggle && mobileMenu) {
+            mobileToggle.addEventListener('click', function () {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+        // i18n
+        const translations = {
+            en: {
+                'nav.services': 'Services',
+                'nav.implants': 'Dental Implants',
+                'nav.straightening': 'Teeth Straightening',
+                'nav.about': 'About Us',
+                'nav.contact': 'Contact',
+                'cta.book': 'Book Consultation',
+                'hero.title': 'Restore Your Smile with Dental Implants',
+                'hero.subtitle': 'Our advanced dental implant solutions provide a strong, natural-looking, and long-lasting replacement for missing teeth.',
+                'testimonial.title': 'Patient Testimonial',
+                'testimonial.desc': 'Hear from one of our patients about their dental implant experience.',
+                'process.title': 'The Dental Implant Process',
+                'process.step1.title': 'Initial Consultation',
+                'process.step1.desc': "We'll assess your oral health and create a personalized treatment plan.",
+                'process.step2.title': 'Implant Placement',
+                'process.step2.desc': 'The implant is surgically placed into the jawbone.',
+                'process.step3.title': 'Healing Period',
+                'process.step3.desc': 'The implant fuses with the jawbone over several months.',
+                'process.step4.title': 'Final Restoration',
+                'process.step4.desc': 'A custom crown is attached to the implant.',
+                'what.title': 'What are Dental Implants?',
+                'what.desc': 'Dental implants are titanium posts that are surgically placed into the jawbone beneath your gums. Once in place, they allow your dentist to mount replacement teeth onto them. Because implants fuse to your jawbone, they provide stable support for artificial teeth.',
+                'benefits.title': 'Benefits of Dental Implants',
+                'benefits.item1.title': 'Natural Look and Feel',
+                'benefits.item1.desc': 'Implants are designed to look, feel, and function like your own teeth.',
+                'benefits.item2.title': 'Improved Chewing',
+                'benefits.item2.desc': 'Enjoy your favorite foods with confidence and comfort.',
+                'benefits.item3.title': 'Durability',
+                'benefits.item3.desc': 'With proper care, dental implants can last a lifetime.',
+                'ctaSection.title': 'Ready to Restore Your Smile?',
+                'ctaSection.desc': 'Contact us today to schedule your consultation and find out if dental implants are right for you.',
+                'ctaSection.button': 'Book Your Consultation',
+                'cta.schedule': 'Schedule a Consultation'
+            },
+            bn: {
+                'nav.services': 'সেবা',
+                'nav.implants': 'ডেন্টাল ইমপ্লান্ট',
+                'nav.straightening': 'দাঁত সোজা করা',
+                'nav.about': 'আমাদের সম্পর্কে',
+                'nav.contact': 'যোগাযোগ',
+                'cta.book': 'অ্যাপয়েন্টমেন্ট বুক করুন',
+                'hero.title': 'ডেন্টাল ইমপ্লান্টে আপনার হাসি ফিরিয়ে আনুন',
+                'hero.subtitle': 'আমাদের উন্নত ইমপ্লান্ট সমাধান শক্তিশালী, প্রাকৃতিক-দর্শন ও দীর্ঘস্থায়ী বিকল্প প্রদান করে।',
+                'testimonial.title': 'রোগীর মতামত',
+                'testimonial.desc': 'ডেন্টাল ইমপ্লান্ট নিয়ে আমাদের এক রোগীর অভিজ্ঞতা শুনুন।',
+                'process.title': 'ডেন্টাল ইমপ্লান্ট প্রক্রিয়া',
+                'process.step1.title': 'প্রাথমিক পরামর্শ',
+                'process.step1.desc': 'আমরা আপনার মুখগহ্বরের অবস্থা মূল্যায়ন করে ব্যক্তিগত চিকিৎসা পরিকল্পনা তৈরি করবো।',
+                'process.step2.title': 'ইমপ্লান্ট বসানো',
+                'process.step2.desc': 'ইমপ্লান্ট সার্জারির মাধ্যমে চোয়ালের হাড়ে বসানো হয়।',
+                'process.step3.title': 'সুস্থ হওয়ার সময়',
+                'process.step3.desc': 'কয়েক মাসে ইমপ্লান্টটি হাড়ের সাথে একীভূত হয়।',
+                'process.step4.title': 'চূড়ান্ত রিস্টোরেশন',
+                'process.step4.desc': 'ইমপ্লান্টের উপর কাস্টম ক্রাউন সংযুক্ত করা হয়।',
+                'what.title': 'ডেন্টাল ইমপ্লান্ট কী?',
+                'what.desc': 'ডেন্টাল ইমপ্লান্ট হলো টাইটানিয়ামের পিন যা মাড়ির নিচে হাড়ে বসানো হয়। এটি হাড়ের সাথে যুক্ত হয়ে কৃত্রিম দাঁতকে স্থিতিশীল সমর্থন দেয়।',
+                'benefits.title': 'ডেন্টাল ইমপ্লান্টের উপকারিতা',
+                'benefits.item1.title': 'প্রাকৃতিক লুক ও অনুভূতি',
+                'benefits.item1.desc': 'ইমপ্লান্ট দেখতে, অনুভবে ও কাজে আপনার নিজস্ব দাঁতের মতো।',
+                'benefits.item2.title': 'আরও স্বাচ্ছন্দ্যে চিবানো',
+                'benefits.item2.desc': 'প্রিয় খাবার উপভোগ করুন আত্মবিশ্বাস ও আরাম নিয়ে।',
+                'benefits.item3.title': 'টেকসই',
+                'benefits.item3.desc': 'সঠিক যত্নে ডেন্টাল ইমপ্লান্ট সারা জীবন টিকতে পারে।',
+                'ctaSection.title': 'আপনার হাসি কি ফিরিয়ে আনতে প্রস্তুত?',
+                'ctaSection.desc': 'আজই যোগাযোগ করুন—আপনার জন্য ইমপ্লান্ট উপযুক্ত কি না জেনে নিন।',
+                'ctaSection.button': 'কনসালটেশন বুক করুন',
+                'cta.schedule': 'কনসালটেশন শিডিউল করুন'
+            }
+        };
+        function applyTranslations(lang) {
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                const value = translations[lang]?.[key];
+                if (value) el.textContent = value;
+            });
+            document.querySelectorAll('[data-i18n-cta]').forEach(el => {
+                const key = el.getAttribute('data-i18n-cta');
+                const value = translations[lang]?.[key];
+                if (value) {
+                    const icon = el.querySelector('.material-icons');
+                    el.textContent = '';
+                    if (icon) { el.appendChild(icon); icon.classList.add('mr-2','text-sm'); }
+                    el.append(' ' + value);
+                }
+            });
+            const toggle = document.getElementById('lang-toggle');
+            if (toggle) toggle.textContent = lang === 'bn' ? 'EN' : 'বাংলা';
+        }
+        function setLanguage(lang) {
+            localStorage.setItem('lang', lang);
+            applyTranslations(lang);
+        }
+        const savedLang = localStorage.getItem('lang') || 'bn';
+        applyTranslations(savedLang);
+        document.getElementById('lang-toggle')?.addEventListener('click', () => {
+            const current = localStorage.getItem('lang') || 'bn';
+            const next = current === 'bn' ? 'en' : 'bn';
+            setLanguage(next);
+        });
+    </script>
+
+</body>
+</html>
